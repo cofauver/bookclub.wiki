@@ -1,0 +1,1 @@
+While the [angular documentation for $resource](https://docs.angularjs.org/api/ngResource/service/$resource) provides some idea of how this tool works, seeing it done was the step that made it possible for me to use it.
