@@ -2,7 +2,14 @@ There's a ton to be learned from just reading and fiddling with the code that Ye
 
 ![Dialog](https://github.com/cofauver/bookclub/blob/master/client/assets/images/Screen%20Shot%202015-09-20%20at%205.31.45%20PM.png?raw=true)
 
- When I'm learning from online resources, I sometimes feel frustrated. Reading blogposts leaves me feeling unengaged and unsure of what will happen when I try to implement tips in _my_ code. When I follow along with a codeschool or codecademy lessons, I feel totally capable of new skills only to find out that I can't string those skills together without prompts from their gamified learning system. Stack overflow is often too specific and I get frustrated with the lack of clarity of communication. I have tried writing questions, but submitting one takes me forever because I want to be clear the first time.
+Having a working, readable piece of code that can easily livereload is a godsend. I can read through and understand what's going on piece by piece. I can manipulate pieces of code to see if I've understood their meanings. I can follow [well-structured](https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub), well-organized code, that's written at a level higher than I am currently capable and attempt to emulate it in adding functionality. Unlike reading blogposts, browsing through StackOverflow, or following along with online lessons, you're in the driver's seat to engage directly with the code and find out how manipulating it could impact it's functionality.
 
-Having a readable piece of code that can easily livereload is a godsend. I can read through and understand what's going on piece by piece. I can manipulate pieces of code to see if I've understood their meanings. I can follow at [well-structured](https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub), well-organized code, that's written at a level higher than I am currently capable and attempt to emulate it in adding functionality.
+Here are some aspects of the boilerplate that are well written and interesting to me:
 
+##Fractal Hierarchy
+
+The boilerplate is organized in a manner consistent with [the current best practices for angular apps](https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub). Each feature is separated into all of the files that create it. Once you're looking at the code for login, you can see the html, the scss, and the javascript that makes login work.
+
+##Login
+
+##
