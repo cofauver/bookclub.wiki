@@ -8,7 +8,7 @@ Here are some aspects of the boilerplate that are well written and interesting t
 
 ##Fractal Hierarchy
 
-The boilerplate is organized in a manner consistent with [the current best practices for angular apps](https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub). Each feature is separated into all of the files that create it. Once you're looking at the code for login, you can see the html, the scss, and the javascript that makes login work.
+The boilerplate is organized in a manner consistent with [the current best practices for angular apps](https://docs.google.com/document/d/1XXMvReO8-Awi1EZXAXS4PzDzdNvV6pGcuaF4Q9821Es/pub). Each feature is separated into all of the files that create it. Once you're looking at the code for login, you can see the html, the scss, and the javascript that makes login work. The model, view, and controller are all right there. 
 
 ##Login
 
