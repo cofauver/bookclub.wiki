@@ -1,6 +1,6 @@
 There's a ton to be learned from just reading and fiddling with the code that Yeoman [generator-angular-fullstack](https://github.com/DaftMonk/generator-angular-fullstack) produces. I have posted a repository with just that [boilerplate code here] (https://github.com/cofauver/boilerplate) and would encourage you to read through it. Even better would be to run the generator on your own system and read the code as you customize it. If you're curious which choices I made, here's my terminal dialog:
 
-![Dialog](https://github.com/cofauver/bookclub/blob/master/client/assets/images/Screen%20Shot%202015-09-20%20at%205.31.45%20PM.png?raw=true =100x)
+![Dialog](https://github.com/cofauver/bookclub/blob/master/client/assets/images/Screen%20Shot%202015-09-20%20at%205.31.45%20PM.png?raw=true)
 
  When I'm learning from online resources, I sometimes feel frustrated. Reading blogposts leaves me feeling unengaged and unsure of what will happen when I try to implement tips in _my_ code. When I follow along with a codeschool or codecademy lessons, I feel totally capable of new skills only to find out that I can't string those skills together without prompts from their gamified learning system. Stack overflow is often too specific and I get frustrated with the lack of clarity of communication. I have tried writing questions, but submitting one takes me forever because I want to be clear the first time.
 
